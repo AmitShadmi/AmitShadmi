@@ -1,16 +1,16 @@
-## Hi there 👋
+# Amit Shadmi
 
-<!--
-**AmitShadmi/AmitShadmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building private AI connectors, knowledge systems, and tooling.  
+Focused on the **Hermes / Suzi Connect** ecosystem. Precision over noise.
 
-Here are some ideas to get you started:
+## Current Focus
+- **Suzi Connect** — private device connector for paired hubs and local projects (Node runtime + tools).
+- **Hermes Knowledge Vault** — curated, reviewed technical knowledge with review gates.
+- Archival snapshots of related projects (Hermes / Argus code exports) for preservation and review.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Approach
+Clean structure, documented limits, tight risk management, and continuous review.  
+Private by default. Public only when it adds value.
+
+---
+*Private repositories contain the active work. This profile is a high-level overview.*
